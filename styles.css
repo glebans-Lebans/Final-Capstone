@@ -165,6 +165,39 @@ img{
             outline:.2rem solid var(--green);
             outline-offset:.2rem;
         }
+
+.menu-button { 
+    /* TODO: native button appearance, focus, and comfortable target. */
+    margin-top:1rem; 
+    min-height:2.75rem; 
+    padding:.5rem 1.5rem; 
+    border:2px solid var(--accent); 
+    background:var(--accent); 
+    color:var(--ink); 
+    font:inherit; 
+    font-weight:700;
+    border-radius: .5rem;  
+}
+.nav-list { 
+    list-style:none; 
+    margin:.75rem 0 0; 
+    padding:0; 
+    /* TODO: narrow layout. */
+    display: grid;
+    gap: 0.25rem
+}
+.nav-list a { 
+    display:block; 
+    color:var(--paper); 
+    padding:.75rem; 
+    text-decoration:none; 
+}
+.js .nav-list[data-open="false"] { 
+  display:none; 
+}
+
+
+
 @media (min-width:58rem){
     main{
         grid-template-columns:14rem 1fr 11rem;
@@ -202,5 +235,49 @@ img{
 @media (max-width: 927px){
     main{
         max-width: 50rem;
+    }
+}
+
+@media screen and (min-width: 49rem){
+    .site-header {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: 1rem;
+    }
+    
+    .brand-box {
+        align-content: center;
+    }
+    
+    .brand {
+        font-size: 1.5rem;
+    }
+    
+    .menu-button {
+        display: none;
+    }
+
+    .nav-list, .js .nav-list[data-open] {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: .5rem;
+        margin: auto;
+    }    
+
+    .nav-list a {
+        border: 2px outset var(--paper);
+        border-radius: .5rem;
+    }
+
+    .nav-list a:hover {
+        box-shadow: 3px 3px 3px var(--ink);
+    }
+
+    .nav-list a:active {
+        box-shadow: 1px 1px 1px var(--ink);
+        outline: 3px dashed var(--paper);
+        outline-offset: 2px;
+        border: 2px inset var(--paper);
     }
 }
