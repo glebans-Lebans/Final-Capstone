@@ -425,6 +425,28 @@ tfoot{
 */
 
 /* Menu State Styles */
+.skip-link { 
+    position:absolute; 
+    left:.5rem; 
+    top:-6rem; 
+    z-index:20; 
+    background:var(--white); 
+    color:var(--dark-gray); 
+    padding:.75rem; 
+}
+.skip-link:focus { 
+    top:.5rem; 
+}
+.site-header { 
+    background:var(--brand); 
+    color:var(--white); 
+    padding:var(--space); 
+}
+.brand { 
+    color:inherit; 
+    font-size:1.25rem; 
+    font-weight:700; 
+}
 
 .menu-button { 
     margin-top:1rem; 
