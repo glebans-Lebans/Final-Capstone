@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Inclusive Form Flow</title>
+        <link rel="stylesheet" href="Unified CSS.css">
+        <script src="navigation.js" defer></script>
+    </head>
+    <body>
+        <header class="page-header">
+            <div class="site-header">
+                <div class="brand-box">
+                    <a class="brand" href="index.html">Water Alliance West</a>
+                </div>
+                <nav aria-label="Primary navigation">
+                    <button class="menu-button" type="button" aria-controls="primary-nav" aria-expanded="false" hidden>Pages</button>
+                    <ul class="nav-list" id="primary-nav">
+                        <li>
+                            <a href="index.html">Home</a>
+                        </li>
+                        <li>
+                            <a href="#">Data</a>
+                        </li>
+                        <li>
+                            <a href="news.html" >News</a>
+                        </li>
+                        <li>
+                            <a href="form.html" aria-current="page">Survey</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+            <p class="eyebrow">Application, Registration, or Request</p>
+            <h1>What is your water use?</h1>
+            <p class="lede">
+                This is a short 2 to 5-minute survey for household water use in the Phoenix Metropolitan Area. We are collecting data from the local population to determine reasons for high consumption, find areas for improvement, and help educate communities on water conservation. Data is collected over the course of three months (quarterly), and we kindly ask for your participation during the three-month period to help us identify usage trends. Findings will be published in our quarterly reports.
+            </p>
+        </header>
+        <main>
+            <section id="expectations">
+                <h2>F1 · Purpose and Expectations</h2>
+                <p>All fields marked with a <span class="required"> * </span> are required.</p> 
+                <p>
+                    Your information is collected only for the purpose of this survey, will not be used to identify you personally, and will not be shared outside our organization. Data used in reports is generalized to submissions per area and does not include personal information.
+                </p>
+                <p>
+                    Please see our section below for specific instructions on how to complete the email, zip code, city/town, and average water usage fields. <a href="#errors">Errors</a>
+                </p>
+            </section>
+            <form action="#" method="get">
+                <fieldset>
+                    <legend>F3 · Contact information</legend>
+                    <p class="help">This information is necessary so we can notify you each month during your participation window, and identify and group your data from each submission.</p>
+                    <div class="field">
+                        <label for="name">First name<span class="required"> * </span></label>
+                        <input id="name" name="name" type="text" autocomplete="name" required>
+                    </div>
+                    <div class="field">
+                        <label for="email">Email address <span class="required"> * </span></label>
+                        <input id="email" name="email" type="email" autocomplete="email" required>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>F3 · Location information</legend>
+                    <p class="help">This information is necessary as our research is location-based.</p>
+                    <div class="field">
+                        <label for="zip">Zip code <span class="required"> * </span></label>
+                        <input id="zip" name="zip" type="text" pattern="[0-9]*" minlength="5" maxlength="5" autocomplete="postal-code" required>
+                    </div>
+                    <div class="field">
+                        <label for="city">City / Town <span class="required"> * </span></label>
+                        <input id="city" name="city" type="text" pattern="[^0-9]*" autocomplete="address-level2" required>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>F3 · Household information</legend>
+                    <p class="help">Tell us about your household and usage. Usage amount is required because it is the core focus of our research.</p>
+                    <div class="field">
+                        <label for="people">Number of people in household</label>
+                        <input id="people" name="people" type="number" min="1" max="20">
+                    </div>
+                    <div class="field">
+                        <label for="usage">Average water usage per month in gallons <span class="required"> * </span></label>
+                        <input id="usage" name="usage" type="number" min="0" max="50000" required>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>F3 · Irrigation</legend>
+                    <p class="help">Do you have an regularly running outdoor irrigation system?</p>
+                    <label class="choice">
+                        <input type="radio" name="irrigation" value="Yes"> 
+                        Yes
+                    </label>
+                    <label class="choice">
+                        <input type="radio" name="irrigation" value="No" checked>
+                        No
+                    </label>
+                </fieldset>
+                <fieldset>
+                    <legend>F3 · Water Saving Units</legend>
+                    <p class="help">
+                        Do you have any water saving units in your home?
+                        Please check all that apply.
+                    </p>
+                    <label class="choice">
+                        <input type="checkbox" name="water-units" value="dishwasher"> 
+                        Dishwasher
+                    </label>
+                    <label class="choice">
+                        <input type="checkbox" name="water-units" value="washer"> 
+                        Washing machine
+                    </label>
+                    <label class="choice">
+                        <input type="checkbox" name="water-units" value="toilet"> 
+                        Toilet
+                    </label>
+                    <label class="choice">
+                        <input type="checkbox" name="water-units" value="shower"> 
+                        Showerhead
+                    </label>
+                    <label class="choice">
+                        <input type="checkbox" name="water-units" value="barrel"> 
+                        Rain barrel
+                    </label>
+                </fieldset>
+
+                <div class="field">
+                    <label for="comments">Comments</label>
+                    <p class="help" id="comments-help">You can provide us with any additional information such as anomalies in water usage here. </p>
+                    <p class="help"> ‼️ For your own privacy, please avoid entering personally identifiable information here. </p>
+                    <textarea id="comments" name="comments" aria-describedby="comments-help"></textarea>
+                </div>
+                <button type="submit">Submit Survey Responses</button>
+            </form>
+            <section id="documentation">
+                <h2>F2 and F6 · Planning and Evidence</h2>
+                <p>Link your field inventory, state matrix, fictional test-data list, completed test record, and AI disclosure.</p>
+                <a href="Application Registration or Request Flow Documentation.pdf" target="_blank">Required Documentation.</a>
+            </section>
+        </main>
+    </body>
+</html>
