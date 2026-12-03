@@ -47,6 +47,7 @@
                 <a href="#irrigation">Irrigation</a>
                 <a href="#water-saving">Water Saving</a>
                 <a href="#comments">Comments</a>
+                <a href="#errors">Error FAQ</a>
             </aside>
             <div class="article">
                 <section id="expectations">
@@ -144,6 +145,42 @@
                     </div>
                     <button type="submit">Submit Survey Responses</button>
                 </form>
+                <section id="errors">
+                    <h2>Error FAQ</h2>
+                    <p>Additional information for specific fields should the form fail to submit</p>
+                    <div class="error-summary">
+                        <p><a href="#email">Jump to Email address</a></p>
+                    </div>
+                    <div class="field field-error">
+                        <label for="email-error-example">Email address</label>
+                        <input id="email-error-example" type="email" value="alex.example" aria-invalid="true" aria-describedby="email-error-message">
+                        <p id="email-error-message"><strong>Error:</strong> Enter an address in the format name@example.com.</p>
+                    </div>
+                    <div class="error-summary">
+                        <p><a href="#zip">Jump to Zip code</a></p>
+                    </div>
+                    <div class="field field-error">
+                        <label for="zip-error-example">Zip Code</label>
+                        <input id="zip-error-example" type="text" value="12345-6789" aria-invalid="true" aria-describedby="zip-error-message">
+                        <p id="zip-error-message"><strong>Error:</strong> Enter a valid five digit numerical zip code. Example: 85020</p>
+                    </div>
+                    <div class="error-summary">
+                        <p><a href="#city">Jump to City / Town</a></p>
+                    </div>
+                    <div class="field field-error">
+                        <label for="city-error-example">City / Town</label>
+                        <input id="city-error-example" type="text" value="PH03N1X" aria-invalid="true" aria-describedby="city-error-message">
+                        <p id="city-error-message"><strong>Error:</strong> Enter a valid city or town without numerical characters. Example: Phoenix or PHOENIX</p>
+                    </div>
+                    <div class="error-summary">
+                        <p><a href="#usage">Jump to Average water usage</a></p>
+                    </div>
+                    <div class="field field-error">
+                        <label for="usage-error-example">Average water usage per month in gallons</label>
+                        <input id="usage-error-example" type="number" min="0" value="-1" aria-invalid="true" aria-describedby="usage-error-message">
+                        <p id="usage-error-message"><strong>Error:</strong> Enter a valid usage amount of 0 or more.</p>
+                    </div>
+                </section>
                 <section id="documentation">
                     <h2>F2 and F6 · Planning and Evidence</h2>
                     <p>Link your field inventory, state matrix, fictional test-data list, completed test record, and AI disclosure.</p>
