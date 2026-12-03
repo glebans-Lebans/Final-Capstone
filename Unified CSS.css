@@ -225,7 +225,7 @@ img{
     gap: 1rem;
 }
 
-section,form{
+form{
     margin-block:2rem;
 }
 
@@ -366,11 +366,6 @@ button:disabled{
 
 
 /* Data Page */
-/*
-section{
-    padding-block:2rem;
-    border-bottom:1px solid var(--dark-gray);
-}
 .story-grid{
     display:grid;gap:var(--space);
     grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));
@@ -422,7 +417,7 @@ tfoot{
     outline:.2rem solid var(--green);
     outline-offset:.2rem;
 }
-*/
+
 
 /* Menu State Styles */
 .skip-link { 
