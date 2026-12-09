@@ -30,6 +30,8 @@
     --gradient: linear-gradient(transparent 80%, var(--light-green));
     --callout-gradient: linear-gradient(315deg, var(--green) 10px, transparent 75%);
     --error-gradient: linear-gradient(transparent 5%, var(--bg-error));
+    --edge-gradient: linear-gradient(270deg, transparent 0%, var(--bg-color) 40%, var(--bg-color) 50%, var(--bg-color) 60%,transparent 100%);
+    --edge-gradient-2: linear-gradient(transparent 0%, var(--main-color) 30%, var(--main-color) 100%);
     --link-color: var(--green);
     --link-font-color: var(--off-white);
     --link-hover-color: var(--blue-gray);
@@ -85,7 +87,10 @@ body{
     margin:0;
     color:var(--font-color);
     background:var(--bg-color);
-    background-image: var(--gradient);
+    background-image: 
+        var(--gradient),
+        var(--edge-gradient),
+        url(images/rough-cloth.png);
     /* background-image: linear-gradient(transparent 20%, transparent 90%, var(--light-green)); */
     font-family:var(--content-font);
     /* font-size: var(--content-font-size); */
@@ -111,6 +116,9 @@ h2, h3 {
     position:relative;
     padding:clamp(2rem,7vw,6rem);
     background:var(--dark-blue-gray);
+    background-image: 
+        var(--edge-gradient-2),
+        url(images/ice-age.png);
     color: var(--white);
 }
 .feature-header h2{
@@ -644,6 +652,7 @@ a:active {
     }    
 
     .nav-list a {
+        background-color: var(--main-color);
         border: 2px outset var(--blue-gray);
         border-radius: .5rem;
     }
