@@ -545,6 +545,10 @@ a:active {
     color: var(--light-green);
 }
 
+footer{
+    padding: 10px;
+    text-align: center;
+}
 
 @media (min-width:58rem){
     main{
