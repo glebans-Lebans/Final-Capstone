@@ -235,7 +235,9 @@ img{
     justify-content: center;
     gap: 1rem;
 }
-
+#vector-story{
+    align-self: start;
+}
 form{
     margin-block:2rem;
 }
@@ -554,13 +556,9 @@ footer{
     main{
         grid-template-columns:14rem 1fr 11rem;
     }
-    .story-guide{
-        position:sticky;
-        inset-block-start:1rem;
-        z-index:var(--layer-sticky);
-        width: 20ch;
-    }
-    .contributors{
+    .story-guide, 
+    .contributors, 
+    #vector-story{
         position:sticky;
         inset-block-start:1rem;
         z-index:var(--layer-sticky);
