@@ -437,10 +437,17 @@ tfoot{
     color:var(--white); 
     padding:var(--space); 
 }
-.brand { 
+.brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
     color:inherit; 
     font-size:1.25rem; 
     font-weight:700; 
+}
+
+#Water-Alliance-West {
+    max-width: 300px;
 }
 
 .menu-button { 
@@ -616,6 +623,7 @@ a:active {
     }
     
     .brand {
+        display: block;
         font-size: 1.5rem;
     }
     
