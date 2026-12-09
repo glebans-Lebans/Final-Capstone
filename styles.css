@@ -172,13 +172,16 @@ main{
     display:block;
     padding:.4rem;
 }
-.feature-figure{
+.feature-figure, .home-card{
     position:relative;
     margin:0;
     padding:1rem;
     border:1px solid var(--border-color);
     border-radius:var(--border-radius);
     box-shadow: var(--drop-shadow);
+}
+.home-card{
+    background-color: var(--card-callout);
 }
 img{
     display:block;
@@ -565,7 +568,7 @@ a:active {
         }
     }
     @supports (clip-path:inset(0.5% round 10%)){
-        .feature-figure img{
+        .feature-figure img, .home-card img{
             clip-path:inset(0.5% round 10%);}
     }
         
@@ -620,6 +623,7 @@ a:active {
     
     .brand-box {
         align-content: center;
+        max-width: 300px;
     }
     
     .brand {
