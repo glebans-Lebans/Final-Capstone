@@ -437,7 +437,7 @@ thead{
 }
 tfoot{
     background: var(--tertiary-color);
-    color: var(--accent-color);
+    color: var(--highlight-color);
 }
 .table-region:focus-visible{
     outline:.2rem solid var(--tertiary-color);
