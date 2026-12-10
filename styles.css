@@ -19,14 +19,17 @@
     --color-border:#747474;
     
     /* Element coloring */
-    --dk-bg-color: var(--dark-gray);
-    --dk-font-color: var(--off-white);
+    /* --dk-bg-color: var(--dark-gray);
+    --dk-font-color: var(--off-white); */
     --border-color: var(--dark-gray);
     --bg-color: var(--off-white);
     --card-callout: var(--light-green);
     --font-color: var(--dark-gray);
     --main-color: var(--dark-blue-gray);
     --secondary-color: var(--blue-gray);
+    --tertiary-color: var(--green);
+    --accent-color: var(--light-green);
+    --highlight-color: var(--white);
     --gradient: linear-gradient(transparent 80%, var(--light-green));
     --callout-gradient: linear-gradient(315deg, var(--green) 10px, transparent 75%);
     --error-gradient: linear-gradient(transparent 5%, var(--bg-error));
@@ -39,7 +42,8 @@
     --drop-shadow: 3px 3px 3px var(--dark-blue-gray);
     --heading-color: var(--off-white);
     --heading-color-2: var(--dark-blue-gray);
-    --drop-shadow: 3px 3px 3px var(--dark-blue-gray);
+    --transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+    --r-transition: background-color 0s ease-in-out, color 0s ease-in-out;
 
     /* Spacing */
     --space: 1rem;
@@ -100,13 +104,9 @@ h1, h2, h3{
     font-family: var(--heading-font);
 }
 h1 {
-    color: var(--off-white);
-    /* color: var(--heading-color); *** probably use this color ***
-    font-size: var(--h1-font-size); */
-    /* color: var(--dark-blue-gray); */
+    color: var(--heading-color);
 }
 h2, h3 {
-    color: var(--dark-blue-gray);
     color: var(--heading-color-2);
 }
 /* h3 {
@@ -115,49 +115,42 @@ h2, h3 {
 .feature-header{
     position:relative;
     padding:clamp(2rem,7vw,6rem);
-    background:var(--dark-blue-gray);
+    background:var(--main-color);
     background-image: 
         var(--edge-gradient-2),
         url(images/ice-age.png);
-    color: var(--white);
+    color: var(--highlight-color);
 }
-.feature-header h2{
-    color: var(--light-green);
-}
+/* .feature-header h2{
+    color: var(--accent-color);
+} */
 .page-header{
     padding:clamp(2rem,6vw,5rem);
     background-color: var(--main-color);
     background-image: var(--callout-gradient);
     color:#fff;
 }
-/* .story-header{
-    padding:clamp(2rem,6vw,5rem);
-    background:var(--dark-blue-gray);
-    color:#fff;
-} */
 .eyebrow{
     padding-top: 16px;
-    color:var(--light-green);
-    /* color:var(--off-white); */
+    color:var(--accent-color);
     font-weight:var(--bold-font);
 }
 .lede{
     max-width:var(--content-width);
     font-size:1.25rem;
 }
-.issue-badge{
+/* .issue-badge{
     position:absolute;
     inset-block-start:1rem;
     inset-inline-end:1rem;
     padding:.5rem;
-    background:var(--light-green);
+    background:var(--accent-color);
     color: var(--font-color);
-}
+} */
 main{
     display:grid;
     gap:2rem;
     max-width:72rem;
-    /* max-width:52rem; */
     margin:auto;
     padding:var(--space);
 }
@@ -169,11 +162,12 @@ main{
     margin-block:3rem;
     scroll-margin-block-start:6rem;
 }
-.story-guide{
+.story-guide,
+.contributors{
     align-self:start;
     padding:1rem;
     border:1px solid var(--border-color);
-    background: var(--white);
+    background: var(--highlight-color);
     box-shadow: var(--drop-shadow);
 }
 .story-guide a{
@@ -190,6 +184,7 @@ main{
 }
 .home-card{
     background-color: var(--card-callout);
+    color: var(--main-color);
 }
 img{
     display:block;
@@ -199,7 +194,7 @@ img{
 .pull-quote{
     margin:2rem 0;
     padding:1rem;
-    border-inline-start:.4rem solid var(--green);
+    border-inline-start:.4rem solid var(--tertiary-color);
     font-size:1.35rem;
 }
 .shape-portrait{
@@ -211,15 +206,8 @@ img{
 .documentation{
     grid-column:1/-1;
     padding:1rem;
-    background: var(--white);
+    background: var(--highlight-color);
     border: 1px solid var(--border-color);
-    box-shadow: var(--drop-shadow);
-}
-.contributors{
-    align-self:start;
-    padding:1rem;
-    border:1px solid var(--border-color);
-    background-color: var(--white);
     box-shadow: var(--drop-shadow);
 }
 .contributors img{
@@ -265,7 +253,7 @@ legend,label{
 
 .help{
     margin:0;
-    color:var(--dark-blue-gray);
+    color:var(--main-color);
 }
 
 input,select,textarea,button{
@@ -285,7 +273,7 @@ textarea{
 }
 
 input:hover, select:hover, textarea:hover {
-    background-color: var(--light-green);
+    background-color: var(--accent-color);
 }
 
 input:active, select:active, textarea:active {
@@ -297,7 +285,7 @@ input:disabled, select:disabled, textarea:disabled {
 }
 
 fieldset input[type="radio"]:hover, fieldset input[type="checkbox"]:hover {
-    outline: 4px solid var(--green);
+    outline: 4px solid var(--tertiary-color);
 }
 
 fieldset input[type="radio"]:active, fieldset input[type="checkbox"]:active {
@@ -333,16 +321,16 @@ button{
     min-height:44px;
     padding:.75rem 1rem;
     background:var(--link-color);
-    color: #fff;
+    color: var(--highlight-color);
     border: var(--border);
     border-radius:var(--border-radius);
     font-weight:700;
 }
 
 :focus-visible{
-            outline:.2rem solid var(--green);
-            outline-offset:.2rem;
-        }
+    outline:.2rem solid var(--tertiary-color);
+    outline-offset:.2rem;
+}
 
 /* Survey Page */
 
@@ -362,7 +350,7 @@ button:hover {
 }
 
 button:active {
-    color: var(--green);
+    color: var(--tertiary-color);
 }
 
 button:disabled{
@@ -397,7 +385,7 @@ img,.story-graphic{
 }
 figcaption,.source-note{
     margin-top:.75rem;
-    color:var(--blue-gray);
+    color:var(--main-color);
 }
 .table-region{
     overflow-x:auto;
@@ -419,15 +407,15 @@ th,td{
     text-align:left;
 }
 thead{
-    background: var(--blue-gray);
-    color: var(--light-green);
+    background: var(--secondary-color);
+    color: var(--accent-color);
 }
 tfoot{
-    background: var(--green);
-    color: var(--light-green);
+    background: var(--tertiary-color);
+    color: var(--accent-color);
 }
 .table-region:focus-visible{
-    outline:.2rem solid var(--green);
+    outline:.2rem solid var(--tertiary-color);
     outline-offset:.2rem;
 }
 
@@ -438,7 +426,7 @@ tfoot{
     left:.5rem; 
     top:-6rem; 
     z-index:20; 
-    background:var(--white); 
+    background:var(--highlight-color); 
     color:var(--dark-gray); 
     padding:.75rem; 
 }
@@ -446,8 +434,6 @@ tfoot{
     top:.5rem; 
 }
 .site-header { 
-    background:var(--brand); 
-    color:var(--white); 
     padding:var(--space); 
 }
 .brand {
@@ -467,9 +453,9 @@ tfoot{
     margin-top:1rem; 
     min-height:2.75rem; 
     padding:.5rem 1.5rem; 
-    border:2px solid var(--green); 
-    background:var(--green); 
-    color:var(--white); 
+    border:2px solid var(--tertiary-color); 
+    background:var(--tertiary-color); 
+    color:var(--highlight-color); 
     font:inherit; 
     font-weight:700;
     border-radius: .5rem;  
@@ -483,7 +469,7 @@ tfoot{
 }
 .nav-list a { 
     display:block; 
-    color:var(--white); 
+    color:var(--highlight-color); 
     padding:.75rem; 
     text-decoration:none; 
 }
@@ -493,37 +479,37 @@ tfoot{
 }
 
 .menu-button:hover {
-    background: var(--blue-gray);
-    color: var(--white);
+    background: var(--secondary-color);
+    color: var(--highlight-color);
     border: 2px outset var(--dark-gray);
     box-shadow: 3px 3px 3px var(--dark-gray);
-    transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+    transition: var(--transition);
 }
 
 .menu-button:focus-visible {
-    outline: 2px solid var(--white);
+    outline: 2px solid var(--highlight-color);
     outline-offset: 2px;
 }
 
 .menu-button:active {
     border: 2px inset var(--dark-gray);
     box-shadow: 3px 1px 1px var(--dark-gray);
-    outline: 3px dashed var(--white);
+    outline: 3px dashed var(--highlight-color);
     outline-offset: 2px;
 }
 
 a:hover {
-    color: var(--green);
+    color: var(--tertiary-color);
 }
 
 .nav-list a:hover {
-    background: var(--blue-gray);
+    background: var(--secondary-color);
     color: var(--off-white);
-    transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+    transition: var(--transition);
 }
 
 a:focus-visible {
-    outline: 2px solid var(--green);
+    outline: 2px solid var(--tertiary-color);
     outline-offset: 2px;
 }
 
@@ -532,19 +518,19 @@ a:active {
 }
 
 .nav-list a:active {
-    color: var(--light-green);
-    outline: 2px solid var(--light-green);
+    color: var(--accent-color);
+    outline: 2px solid var(--accent-color);
 }
 
 .nav-list a[aria-current="page"] {
     font-weight: bold;
-    color: var(--green);
+    color: var(--tertiary-color);
     text-shadow: 1px 1px 1px var(--dark-gray);
-    border-left: 2px solid var(--green);
+    border-left: 2px solid var(--tertiary-color);
 }
 
 .nav-list a[aria-current="page"]:active {
-    color: var(--light-green);
+    color: var(--accent-color);
 }
 
 footer{
@@ -568,7 +554,7 @@ footer{
         position:relative;
         z-index:var(--layer-raised);
         margin-inline-start:-4rem;
-        background:var(--light-green);
+        background:var(--accent-color);
     }
     @supports (shape-outside:circle(50%)){
         .shape-portrait{
@@ -655,7 +641,7 @@ footer{
 
     .nav-list a {
         background-color: var(--main-color);
-        border: 2px outset var(--blue-gray);
+        border: 2px outset var(--secondary-color);
         border-radius: .5rem;
     }
 
@@ -665,13 +651,22 @@ footer{
 
     .nav-list a:active {
         box-shadow: 1px 1px 1px var(--dark-gray);
-        outline: 3px dashed var(--white);
+        outline: 3px dashed var(--highlight-color);
         outline-offset: 2px;
-        border: 2px inset var(--blue-gray);
+        border: 2px inset var(--secondary-color);
     }
 
     .nav-list a[aria-current="page"] {
-        color: var(--light-green);
-        border-left: 2px solid var(--light-green);
+        color: var(--accent-color);
+        border-left: 2px solid var(--accent-color);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .menu-button:hover{
+        transition: var(--r-transition);
+    }
+    .nav-list a:hover{
+        transition: var(--r-transition);
     }
 }
