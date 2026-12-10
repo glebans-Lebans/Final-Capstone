@@ -139,14 +139,14 @@ h2, h3 {
     max-width:var(--content-width);
     font-size:1.25rem;
 }
-/* .issue-badge{
+.issue-badge{
     position:absolute;
     inset-block-start:1rem;
     inset-inline-end:1rem;
     padding:.5rem;
     background:var(--accent-color);
     color: var(--font-color);
-} */
+}
 main{
     display:grid;
     gap:2rem;
@@ -185,6 +185,7 @@ main{
 }
 .home-card{
     background-color: var(--card-callout);
+    background-image: var(--callout-gradient);
     color: var(--main-color);
 }
 img{
@@ -437,7 +438,7 @@ tfoot{
     top:.5rem; 
 }
 .site-header { 
-    padding:var(--space); 
+    padding: 2rem var(--space) var(--space) var(--space);
 }
 .brand {
     display: flex;
@@ -615,6 +616,7 @@ footer{
 
 @media screen and (min-width: 49rem){
     .site-header {
+        padding: var(--space);
         display: grid;
         grid-template-columns: 1fr 2fr;
         gap: 1rem;
