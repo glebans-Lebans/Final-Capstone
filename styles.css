@@ -188,6 +188,19 @@ main{
     background-image: var(--callout-gradient);
     color: var(--main-color);
 }
+
+.decorative{
+    margin: 0 0 0 48px;
+    background-image: url(images/Water-flow.svg);
+    background-size: cover;
+}
+
+.decorative-2{
+    background-image: url(images/Water-flow.svg);
+    background-size: cover;
+    background-position: 100%;
+}
+
 img{
     display:block;
     max-width:100%;
@@ -238,6 +251,7 @@ img{
     text-decoration: none;
 }
 
+/* Survey Page */
 
 form{
     margin-block:2rem;
@@ -344,8 +358,6 @@ button{
     outline:.2rem solid var(--tertiary-color);
     outline-offset:.2rem;
 }
-
-/* Survey Page */
 
 .error-summary,.field-error{
     padding:1rem;

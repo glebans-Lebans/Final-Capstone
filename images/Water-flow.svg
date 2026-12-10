@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Water-flow" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 163.89 1059">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: url(#linear-gradient);
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="81.95" y1="1059" x2="81.95" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2484c6" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#91b1d8" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#2484c6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path id="water" class="cls-1" d="M161.72,1057.5H34.5c12.02-164.44-38.92-342.61-13.51-528C43.92,362.17,27,186.88,1.72,1.5h160c-33.97,158.89-32.62,339.97-17.76,528,13.06,165.23-50,349.81,17.76,528Z"/>
+</svg>
