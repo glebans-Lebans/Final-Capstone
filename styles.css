@@ -163,7 +163,8 @@ main{
     scroll-margin-block-start:6rem;
 }
 .story-guide,
-.contributors{
+.contributors,
+#vector-story{
     align-self:start;
     padding:1rem;
     border:1px solid var(--border-color);
@@ -224,7 +225,9 @@ img{
     gap: 1rem;
 }
 #vector-story{
-    align-self: start;
+    background: var(--accent-color);
+    background-image: var(--callout-gradient);
+    font-style: italic;
 }
 form{
     margin-block:2rem;
