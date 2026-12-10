@@ -230,6 +230,15 @@ img{
     background-image: var(--callout-gradient);
     font-style: italic;
 }
+#btt{
+    position:fixed;
+    inset-block-end:1rem;
+    inset-inline-end:1rem;
+    font-size: 2rem;
+    text-decoration: none;
+}
+
+
 form{
     margin-block:2rem;
 }
