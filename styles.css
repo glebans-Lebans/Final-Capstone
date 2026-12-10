@@ -390,6 +390,11 @@ button:disabled{
     font-weight: bold;
 }
 
+#zip-error-example,
+#city-error-example {
+    background-image: var(--error-gradient);
+    box-shadow: -5px 0px 0px 0px var(--color-error);
+}
 
 /* Data Page */
 .story-grid{
